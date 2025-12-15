@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="cdnjs.cloudflare.com" />
+
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+    <title>Jokenpô</title>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Jokenpô</h1>
+      <p>
+        Bem-vindo ao jogo Jokenpô! Escolha sua jogada e desafie o computador.
+      </p>
+
+      <div class="buttons">
+        <button id="rock" onclick="playGame('rock')">&#x270A;&#x1F3FB;</button>
+        <button id="paper" onclick="playGame('paper')">
+          &#x1F590;&#x1F3FB;
+        </button>
+        <button id="scissors" onclick="playGame('scissors')">
+          &#x270C;&#x1F3FB;
+        </button>
+      </div>
+
+      <p class="result"></p>
+
+      <p class="your-score">Sua pontuação : <span id="human-score">0</span></p>
+      <p class="machine-score">
+        Pontuação do Pedrin : <span id="machine-score">0</span>
+      </p>
+    </div>
+  </body>
+</html>
